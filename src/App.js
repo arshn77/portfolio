@@ -28,13 +28,13 @@ const projects = [
   {
     name: "Asteroid Game",
     kind: "Browser game",
-    link: "https://arshn77.github.io/asteroid-game/",
+    link: "https://asteroid-game-one-rouge.vercel.app/",
     img: "/images/asteroid.png",
   },
   {
     name: "iTunes Artist Search",
     kind: "Web app",
-    link: "https://arshn77.github.io/artist-search/",
+    link: "https://artist-search-tau.vercel.app/",
     img: "/images/itunes-logo.png",
   },
 ];
